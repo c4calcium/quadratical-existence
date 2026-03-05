@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "now you have four lives to lose!",
+    "min_format": [
+      94,
+      1
+    ],
+    "max_format": 94
+  }
+}

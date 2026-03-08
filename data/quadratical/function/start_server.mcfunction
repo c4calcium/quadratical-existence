@@ -11,3 +11,4 @@ team modify one_life color red
 team modify no_lives color gray
 
 scoreboard objectives add lives dummy lives
+scoreboard objectives add death deathCount death

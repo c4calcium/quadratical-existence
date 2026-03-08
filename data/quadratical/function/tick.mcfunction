@@ -1,0 +1,1 @@
+execute as @a[scores={death=1..}] at @s run function quadratical:death
